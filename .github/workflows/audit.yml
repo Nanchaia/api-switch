@@ -1,0 +1,19 @@
+name: Release Audit
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run release audit
+        shell: cmd
+        run: audit-release.bat --no-pause
