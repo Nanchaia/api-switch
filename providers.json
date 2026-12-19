@@ -1,0 +1,65 @@
+{
+  "providers": {
+    "deepseek": {
+      "name": "DeepSeek",
+      "protocols": {
+        "anthropic": "https://api.deepseek.com/anthropic",
+        "openai-responses": "https://api.deepseek.com/v1",
+        "openai-chat": "https://api.deepseek.com/v1"
+      },
+      "models": ["deepseek-flash", "deepseek-v4-pro"],
+      "default_model": "deepseek-flash"
+    },
+    "ark": {
+      "name": "火山方舟 Ark",
+      "protocols": {
+        "anthropic": "https://ark.cn-beijing.volces.com/api/coding",
+        "openai-responses": "https://ark.cn-beijing.volces.com/api/coding/v3",
+        "openai-chat": "https://ark.cn-beijing.volces.com/api/coding/v3"
+      },
+      "models": [],
+      "default_model": ""
+    },
+    "moonshot": {
+      "name": "Kimi / Moonshot",
+      "protocols": {
+        "anthropic": "https://api.moonshot.cn/anthropic",
+        "openai-chat": "https://api.moonshot.cn/v1"
+      },
+      "models": [],
+      "default_model": ""
+    },
+    "zhipu": {
+      "name": "智谱 GLM",
+      "protocols": {
+        "anthropic": "https://open.bigmodel.cn/api/anthropic",
+        "openai-chat": "https://open.bigmodel.cn/api/paas/v4"
+      },
+      "models": [],
+      "default_model": ""
+    },
+    "openai": {
+      "name": "OpenAI",
+      "protocols": {
+        "openai-responses": "https://api.openai.com/v1",
+        "openai-chat": "https://api.openai.com/v1"
+      },
+      "models": [],
+      "default_model": ""
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "protocols": {
+        "anthropic": "https://api.anthropic.com"
+      },
+      "models": [],
+      "default_model": ""
+    },
+    "custom": {
+      "name": "自定义提供商",
+      "protocols": {},
+      "models": [],
+      "default_model": ""
+    }
+  }
+}
